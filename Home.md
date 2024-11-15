@@ -1,3 +1,5 @@
+![ksumcspeedrun](https://github.com/user-attachments/assets/ca2ea507-a0df-4538-9492-1b44980fa431)
+
 # HOW TO PLAY
 
 ## GOAL
