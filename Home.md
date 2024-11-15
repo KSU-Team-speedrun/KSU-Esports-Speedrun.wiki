@@ -54,4 +54,4 @@ Please view the [admin commands wiki](https://github.com/KSU-Team-speedrun/KSU-M
 
 ## CONFIG
 
-Please view the [config wiki](https://github.com/KSU-Team-speedrun/KSU-MC-Speedrun/wiki/Admin-Commands) for more information on the config.yml file.
+Please view the [config wiki](https://github.com/KSU-Team-speedrun/KSU-MC-Speedrun/wiki/Config) for more information on the config.yml file.
