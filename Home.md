@@ -22,7 +22,7 @@ Speedruns can be weighted. That is, specific objectives can be set with certain 
 
 **Weighted Speedrun Example**
 
-In the below example, players can select which objectives they want to go for. It doesn't matter what objectives they choose to complete; the first to 10 points wins.
+In the below example, players can select which objectives they want to go for. It doesn't matter what objectives they choose to complete: the first to 10 points wins.
 
 **Objective #1:** MINE 64 STONE - 1 point
 
@@ -43,3 +43,7 @@ In the below example, players can select which objectives they want to go for. I
 **Unweighted Speedruns**
 
 In an unweighted speedrun, the first team to complete all objectives wins - regardless of the weight of each individual objective. 
+
+## TEAMS 
+
+Please view  for more information on teams.
