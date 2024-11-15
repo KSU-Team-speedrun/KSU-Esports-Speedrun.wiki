@@ -46,4 +46,7 @@ In an unweighted speedrun, the first team to complete all objectives wins - rega
 
 ## TEAMS 
 
-Please view  for more information on teams.
+Please view the [user commands and interface wiki](https://github.com/KSU-Team-speedrun/KSU-MC-Speedrun/wiki/User-Commands-and-Interface) for more information on teams.
+
+## ADMINISTRATION
+
