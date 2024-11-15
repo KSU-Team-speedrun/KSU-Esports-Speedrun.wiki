@@ -1,6 +1,6 @@
 # USER COMMANDS AND INTERFACE
 
-
+All admin commands require the permission node **ksu.speedrun.admin**.
 
 ## TEAM SELECTION INTERFACE
 
