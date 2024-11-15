@@ -38,12 +38,6 @@ Non-participating administrators can view objectives and their corresponding num
 
 ![Screen Shot 2024-11-14 at 10 28 01 PM](https://github.com/user-attachments/assets/b3cef288-64f8-4969-9029-9d9325f707ef)
 
-Participating players can also view objectives by typing **/objectives**; this displays a more user-centered objective UI that displays all objective information, grouped by **incomplete objectives** and **complete objectives**, and ordered by weight.
-
-### NON-ADMIN OBJECTIVE VIEW
-
-![Screen Shot 2024-11-14 at 10 35 54 PM](https://github.com/user-attachments/assets/e6b11b54-4931-48e2-bb84-3fba263b3e16)    ![Screen Shot 2024-11-14 at 10 36 17 PM](https://github.com/user-attachments/assets/935973ec-8373-473c-ad2a-72d86469261b)
-
 ## REMOVING OBJECTIVES
 
 Objectives can be removed by typing **/speedrun remObjective [objectiveNumber]**, where _objectiveNumber_ corresponds to the number next to the objective in the **ADMIN OBJECTIVE VIEW**.
