@@ -1,5 +1,7 @@
 # ADMIN COMMANDS
 
+All admin commands require the permission node **ksu.speedrun.admin**
+
 ## ADDING OBJECTIVES
 
 To add objectives, use the following command format: **/speedrun addObjective [objectiveType] [target] <-flag(s)>**
