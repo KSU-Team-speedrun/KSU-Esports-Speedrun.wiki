@@ -62,10 +62,6 @@ The world border of the map is 5000 by default. To change it, you may type the c
 
 The player spawn radius is 300 blocks by default. To change it, you may type the command: **/speedrun setSpawnRadius [spawnRadius]**
 
-### EDIT PLAYER SPAWN RADIUS
-
-The player spawn radius is 300 blocks by default. To change it, you may type the command: **/speedrun setSpawnRadius [spawnRadius]**
-
 ### EDIT TIME LIMIT
 
 The game time limit is 1 hour by default. To change it, you may type the command: **/speedrun setTimeLimit [timeInMinutes]**
